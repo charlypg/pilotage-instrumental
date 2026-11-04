@@ -8,7 +8,9 @@ Chaque groupe devra réaliser une vidéo explicative de **1 à 2 minutes** prés
 
 Le système, constitué d'une **Raspberry Pi 5 équipée d'une caméra et d'une platine XYZ**, devra fonctionner de manière autonome.
 
-## Matériel fourni
+## Matériel
+
+### Fourni
 
 - Raspberry Pi 5, 8 Go de RAM ;
 - caméra Module 3 ;
@@ -16,7 +18,7 @@ Le système, constitué d'une **Raspberry Pi 5 équipée d'une caméra et d'une 
 - différents modèles de platines motorisées ;
 - câbles et accessoires divers.
 
-## Matériel à prévoir
+### À prévoir
 
 Chaque binôme devra disposer au minimum :
 
