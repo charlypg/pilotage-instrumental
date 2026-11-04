@@ -37,6 +37,32 @@ L'utilisation du réseau **Eduroam** peut entraîner des difficultés de configu
 
 Afin de limiter les difficultés de connexion indépendantes du projet lui-même, l'utilisation d'un **PC portable et du partage de connexion d'un téléphone** est donc privilégiée.
 
+## Préliminaires
+
+- Faire un schéma de principe.
+- Flasher **Raspberry Pi OS Bookworm** (pas la dernière version !!!) sur une carte SD.
+- Insérer la carte SD dans le Raspberry Pi et le démarrer.
+- Suivre la procédure d'installation.
+- Effectuer une mise à jour des logiciels. Suivre les options par défaut.
+- Créer un environnement virtuel Python
+
+## Partie 1 : Gestion du flux vidéo avec caméra fixe
+***Les parties 1 et 2 sont indépendantes.***
+
+Packages utiles :
+
+- Streaming : *MediaMTX*
+- Traitement des images : *OpenCV*, *NumPy*, *MediaPipe*
+
+## Partie 2 : Gestion des servomoteurs
+***Les parties 1 et 2 sont indépendantes.***
+
+Comment faire ?
+
+## Partie 3 : Fusion vers application finale
+
+TODO
+
 ## Crédits
 
 - René Farcy, Professeur à Université Paris-Saclay
