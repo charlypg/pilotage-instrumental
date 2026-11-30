@@ -37,6 +37,13 @@ L'utilisation du réseau **Eduroam** peut entraîner des difficultés de configu
 
 Afin de limiter les difficultés de connexion indépendantes du projet lui-même, l'utilisation d'un **PC portable et du partage de connexion d'un téléphone** est donc privilégiée.
 
+## Architecture
+
+<figure align="center">
+  <img src="./images/sch.svg" width="500">
+  <figcaption>Figure 1 : Schéma de principe.</figcaption>
+</figure>
+
 ## Préliminaires
 
 - Faire un schéma de principe.
