@@ -2,11 +2,11 @@
 
 ## Sujet
 
-Réaliser un système permettant à un créateur de contenu de se filmer seul tout en restant mobile, en utilisant des commandes gestuelles pour déterminer l'orientation de la caméra et contrôler le zoom.
+Réaliser un système permettant à un créateur de contenu de se filmer seul tout en restant mobile, en utilisant des commandes gestuelles pour déterminer l'orientation de la caméra, contrôler le zoom et les effets.
 
 Chaque groupe devra réaliser une vidéo explicative de **1 à 2 minutes** présentant et démontrant les possibilités de sa solution technique.
 
-Le système, constitué d'une **Raspberry Pi 5 équipée d'une caméra et d'une platine XYZ**, devra fonctionner de manière autonome.
+Le système, constitué d'une **Raspberry Pi 5 équipée d'une caméra et d'une platine XYZ**.
 
 ## Matériel
 
