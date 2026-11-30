@@ -58,10 +58,12 @@ Afin de limiter les difficultés de connexion indépendantes du projet lui-même
 ## Partie 1 : Gestion du flux vidéo avec caméra fixe
 ***Les parties 1 et 2 sont indépendantes.***
 
-Packages utiles :
+Dans ce projet, la gestion de l'image comporte deux aspects : le **streaming** et le **traitement numérique de l'image**. 
 
-- Streaming : *MediaMTX*
-- Traitement des images : *OpenCV*, *NumPy*, *MediaPipe*
+Pour la **partie streaming**, nous suggérons l'utilisation de *MediaMTX*. Plus de détails plus bas.
+
+Pour les aspects traitement d'image, et notamment reconnaissance de gestes, nous suggérons *OpenCV*, *NumPy* et *MediaPipe*.
+
 
 ### Streaming avec *MediaMTX*
 
@@ -72,6 +74,10 @@ paths:
   cam:
     source: rpiCamera
 ```
+
+### MediaPipe
+
+*TODO*
 
 ## Partie 2 : Gestion des servomoteurs
 ***Les parties 1 et 2 sont indépendantes.***
