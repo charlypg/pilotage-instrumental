@@ -63,6 +63,16 @@ Packages utiles :
 - Streaming : *MediaMTX*
 - Traitement des images : *OpenCV*, *NumPy*, *MediaPipe*
 
+### Streaming avec *MediaMTX*
+
+Config de base:
+
+```yaml
+paths:
+  cam:
+    source: rpiCamera
+```
+
 ## Partie 2 : Gestion des servomoteurs
 ***Les parties 1 et 2 sont indépendantes.***
 
