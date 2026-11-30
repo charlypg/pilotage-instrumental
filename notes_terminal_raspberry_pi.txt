@@ -1,0 +1,103 @@
+Recommandation : User : pi / mdp : pi
+
+Imbrication/origine des OS :
+GNU - Linux <-- Debian <-- Raspberry pi OS
+
+Dans le Terminal du Raspberry :
+
+Mises à jour :
+sudo apt update 
+sudo apt upgade
+sudo apt install libre-office (ne pas exécuté car seulement 1 exemple de ce que l'on peut installer via apt)
+
+sudo (décomposition) :
+	su = "super user"
+	"do" = anglais faire
+
+Emplacement des fichiers : /home/user_name (ici /home/pi)
+
+Commande d'action sur les fichiers :
+	- pwd = print working directory : affiche le chemin complet du répertoire de travail
+	- ls = liste : énumère les sous dossier présent dans le  dossier de travail
+	- cd = change directory : permet de changer de dossier de travail dans l'arborescence
+	- mkdir = make directory : faire/crée un nouveau sous dossier
+	- cp = copie : duplique des fichiers ou des dossiers d'un emplacement vers un autre
+	- mv = move : modifier le nom et/ou déplacer un fichier/dossier
+	- ip addr = adresse IP : Affiche l'état des interfaces réseau + permet de connaître l'adresse IP et MAC de la carte sur le réseau
+	- rm = remove : Permet de supprimer (effacer définitivement) des fichiers ou des dossiers du système
+	- cat = concatenate : Permet d'afficher le contenu complet d'un fichier texte directement dans le terminal sans éditeur
+	- nano = éditeur de texte simple et textuel directement dans le terminal. 
+		--> Pratique pour créer/modifier du code ou des fichiers de configuration
+
+======================================================================
+          ARCHITECTURE DES DOSSIERS DANS LE RASPBERRY PI 5
+======================================================================
+
+/ 			    (Racine du système)
+├── bin/
+├── sbin/
+├── var/
+├── ...
+└── home/
+    ├── pi/       			<-- (Votre dossier utilisateur principal)
+    │   ├── Documents/
+    │   ├── Image/
+    │   ├── ...
+    │   └── projet_ins/  	<-- (Votre dossier de projet d'instrumentation)
+    └── user2/    			<-- (autre utilisateur)
+
+======================================================================
+
+
+Tab : autocomplétions
+
+Décomposition de la ligne : pi@raspberrypi:~ $
+	- pi = user
+	- raspberrypi = nom de la machine
+	- ~ = "/home/pi" en version raccourci
+	- $ = séparateur
+
+si on envoie la commande : cd Documents 
+la console répond : pi@raspberrypi : ~/Documents $
+cd : "change directory" = change le répertoire de travail. 
+Attention à bien définir le dossier de travail.
+
+Raccourcis clavier utiles pour sur le terminal :
+	- Ctrl + A = retour début de la ligne de commande
+	- Ctrl + E = aller à la fin de la ligne de commande
+	- Ctrl + C = arrête et tue immédiatement le programme, le script ou la commande en cours d'exécution dans le terminal
+	- Ctrl + Z = Suspendre : met en pause le processus en cours
+	- flèche du haut = récupération de la ligne de commande précédemment envoyée
+	- flèche du bas = navigation parmi les commandes précédente (opposition avec flèche du haut)
+
+
+Interaction entre PC et le Raspberry :
+	- sous Linux : Commande dans le terminal : ssh user@ip_machine
+	- sous Windows : PuTTy
+
+pour sauvegarder SD : image Disque 
+NB : à ne pas faire tout le temps prend de la place et est long mais utile d'avoir une sauvegarde en cas de corruption de donnée
+
+Prompte pour notre "LLM favori" :
+"Très cher comment récupérer et traiter un flux vidéo WebRTC sur un Raspberry Pi 5 sous Bookworm avec python ?"
+=> Dans un bon prompt, on donne les informations nécessaires et importantes: Logiciel, machine, version de l'OS, etc. 
+Le vocabulaire doit être précis pour que ce que propose le LLM corresponde à ce que vous voulez. 
+
+cat ~/.bash_history : afficher l'intégralité de l'historique des commandes que vous avez tapées dans le terminal
+
+Autre commande qui pourrait être utile en plus de "sudo" :
+raspi-config = raspi-config = Ouvre l'outil de configuration officiel du Raspberry Pi
+	Permet activer le Wi-Fi, la caméra, changer le mot de passe, ou configurer les interfaces (SSH, SPI, etc.)
+shutdown -h now :
+	shutdown = Permettant d'éteindre ou de redémarrer le système de manière propre et sécurisée
+	-h (halt) = Indiquer au système qu'il doit s'éteindre complètement (arrêter le processeur) plutôt que de simplement redémarrer
+	now = Indique que l'action doit s'effectuer immédiatement, sans délai ni compte à rebours
+reboot = Commande permettant de redémarrer immédiatement le système
+
+./mon_programme : permet d'exécuter le programme nommé "mon_programme" placer dans le dossier de travail
+
+python3 mon_prog.py : lancer et exécuter un script écrit en langage Python directement depuis le terminal de votre Raspberry Pi
+	- python3 : Appelle l'interpréteur Python (version 3), permet de lire, comprendre et exécuter le code ligne par ligne
+	- mon_prog.py : C'est le nom du fichier de code source que vous souhaitez exécuter
+	
+ATTENTION: Utiliser venv avec python
