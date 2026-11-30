@@ -53,6 +53,8 @@ Afin de limiter les difficultés de connexion indépendantes du projet lui-même
 - Effectuer une mise à jour des logiciels. Suivre les options par défaut.
 - Créer un environnement virtuel Python
 
+**IMPORTANT :** Pour vous aider dans votre apprentissage de l'utilisation du terminal sur le Raspberry, vous trouverez sur ce dépôt un fichier texte résumant un certain nombre de points importants.
+
 ## Partie 1 : Gestion du flux vidéo avec caméra fixe
 ***Les parties 1 et 2 sont indépendantes.***
 
