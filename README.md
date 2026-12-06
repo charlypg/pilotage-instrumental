@@ -8,6 +8,12 @@ Chaque groupe devra réaliser une vidéo explicative de **1 à 2 minutes** prés
 
 Le système, constitué d'une **Raspberry Pi 5 équipée d'une caméra et d'une platine XYZ**.
 
+## Rendu
+
+- **Vidéo** de démonstration de 2 minutes montrant les capacités du système
+- **Rapport.** Il peut prendre la forme d'un pdf ou d'un site web sur GitHub Pages. Il expliquera le fonctionnement du système et permettant sa reproduction. Il comportera un schéma général et des perspectives d'amélioration. Bonus: avec le même matériel, qu'auriez-vous aimer faire comme projet ?
+- Dossier du projet avec les **codes**
+
 ## Matériel
 
 ### Fourni
