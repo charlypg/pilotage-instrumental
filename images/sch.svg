@@ -23,17 +23,28 @@
      inkscape:pagecheckerboard="0"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="0.93859298"
-     inkscape:cx="314.83295"
-     inkscape:cy="336.14145"
+     inkscape:zoom="0.66368546"
+     inkscape:cx="302.10094"
+     inkscape:cy="303.60768"
      inkscape:window-width="1850"
      inkscape:window-height="1016"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="g68684-7" />
   <defs
      id="defs2">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect7100"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
     <inkscape:path-effect
        effect="bspline"
        id="path-effect91423"
@@ -416,25 +427,70 @@
     </g>
     <g
        id="g68684"
-       transform="translate(-29.203235,-100.18689)">
-      <rect
-         style="fill:#029be3;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="rect846-3-5-0"
-         width="35.938053"
-         height="12.63176"
-         x="35.935417"
-         y="147.89438" />
-      <text
-         xml:space="preserve"
-         style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;stroke-width:0.264583"
-         x="40.367203"
-         y="155.88834"
-         id="text6025-6-3-6"><tspan
-           sodipodi:role="line"
-           id="tspan6023-7-5-2"
-           style="stroke-width:0.264583"
-           x="40.367203"
-           y="155.88834">Alimentation</tspan></text>
+       transform="translate(-30.262538,3.4095503)">
+      <g
+         id="g4696"
+         transform="translate(-0.52916667,-16.933338)">
+        <rect
+           style="fill:#029be3;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect846-3-5-0"
+           width="35.938053"
+           height="12.63176"
+           x="35.935417"
+           y="147.89438" />
+        <text
+           xml:space="preserve"
+           style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;stroke-width:0.264583"
+           x="54.091633"
+           y="153.24254"
+           id="text6025-6-3-6"><tspan
+             sodipodi:role="line"
+             id="tspan6023-7-5-2"
+             style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+             x="54.091633"
+             y="153.24254">Alimentation</tspan><tspan
+             sodipodi:role="line"
+             style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+             x="54.091633"
+             y="158.53419"
+             id="tspan1544">stabilisée</tspan></text>
+      </g>
+    </g>
+    <g
+       id="g68684-7"
+       transform="translate(-27.721028,-80.851359)">
+      <g
+         id="g7063">
+        <rect
+           style="fill:#029be3;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect846-3-5-0-3"
+           width="35.938053"
+           height="12.63176"
+           x="35.40625"
+           y="130.96104" />
+        <text
+           xml:space="preserve"
+           style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;stroke-width:0.264583"
+           x="53.562466"
+           y="136.3092"
+           id="text6025-6-3-6-5"><tspan
+             sodipodi:role="line"
+             id="tspan6023-7-5-2-6"
+             style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+             x="53.562466"
+             y="136.3092">Alimentation</tspan><tspan
+             sodipodi:role="line"
+             style="text-align:center;text-anchor:middle;stroke-width:0.264583"
+             x="53.562466"
+             y="141.60086"
+             id="tspan1544-2">secteur</tspan></text>
+      </g>
+      <path
+         style="fill:none;stroke:#5e51d1;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 45.134845,142.18363 c -2.090557,2.68353 -4.181082,5.36702 -1.645497,6.15953 2.535585,0.7925 9.69675,-0.30587 12.517645,1.35186 2.820896,1.65773 1.301711,6.07122 2.940151,6.9076 1.63844,0.83638 6.434206,-1.90414 8.569806,-2.38136 2.135599,-0.47721 1.611098,1.30863 2.83025,2.15495 1.219153,0.84632 4.181546,0.75328 7.143742,0.66024"
+         id="path7098"
+         inkscape:path-effect="#path-effect7100"
+         inkscape:original-d="m 45.134845,142.18363 c -2.090263,2.68376 -4.18079,5.36725 -6.271582,8.05048 7.161716,-1.09815 14.322881,-2.19652 21.483924,-3.29518 -1.518981,4.41393 -3.038166,8.82742 -4.557646,13.24074 4.796222,-2.74036 9.591986,-5.48088 14.387583,-8.22171 -0.524259,1.78618 -1.048761,3.57202 -1.573538,5.35763 2.962775,-0.0928 5.925169,-0.18583 8.887356,-0.27914" />
     </g>
     <g
        id="g68760">
@@ -628,16 +684,10 @@
          y="58.437134">SSH</tspan></text>
     <path
        style="fill:none;stroke:#cc0000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 17.369489,58.392667 c 0,25.250296 0,50.500293 0,75.750063"
+       d="m 17.369489,101.75638 c 0,10.79557 0,21.59101 0,32.38635"
        id="path91421"
        inkscape:path-effect="#path-effect91423"
-       inkscape:original-d="m 17.369489,58.392667 c 2.65e-4,25.250296 2.65e-4,50.500293 0,75.750063" />
-    <path
-       style="fill:none;stroke:#cc0000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 49.405692,75.593645 c -10.786392,0 -21.572657,0 -32.35883,0"
-       id="path91421-6"
-       inkscape:path-effect="#path-effect91423-65"
-       inkscape:original-d="m 49.405692,75.593645 c -10.786392,2.65e-4 -21.572657,2.65e-4 -32.35883,0" />
+       inkscape:original-d="m 17.369489,101.75638 c 2.65e-4,10.79557 2.65e-4,21.59101 0,32.38635" />
     <path
        style="fill:none;stroke:#cc0000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 52.82558,101.71954 c -11.917832,0 -23.835525,0 -35.753115,0"
@@ -670,32 +720,43 @@
        inkscape:original-d="m 24.834176,84.861535 c 8.213535,-2.6e-4 16.426973,-2.6e-4 24.640336,0" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 24.777827,58.392667 c 0,25.250296 0,50.500293 0,75.750063"
+       d="m 24.777827,84.448553 c 0,16.564907 0,33.129617 0,49.694177"
        id="path91421-0"
        inkscape:path-effect="#path-effect91423-2"
-       inkscape:original-d="m 24.777827,58.392667 c 2.65e-4,25.250296 2.65e-4,50.500293 0,75.750063" />
+       inkscape:original-d="m 24.777827,84.448553 c 2.65e-4,16.564907 2.65e-4,33.129617 0,49.694177" />
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;fill:#cc0000;fill-opacity:1;stroke-width:0.264583"
-       x="13.002892"
-       y="138.44884"
+       x="9.0029755"
+       y="132.71242"
        id="text92995"><tspan
          sodipodi:role="line"
          id="tspan92993"
          style="fill:#cc0000;fill-opacity:1;stroke-width:0.264583"
-         x="13.002892"
-         y="138.44884">5V</tspan></text>
+         x="9.0029755"
+         y="132.71242">5V</tspan></text>
     <text
        xml:space="preserve"
        style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;stroke-width:0.264583"
-       x="24.783508"
-       y="138.65474"
+       x="26.307495"
+       y="132.37105"
        id="text94679"><tspan
          sodipodi:role="line"
          id="tspan94677"
          style="stroke-width:0.264583"
-         x="24.783508"
-         y="138.65474">GND</tspan></text>
+         x="26.307495"
+         y="132.37105">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;line-height:1.25;font-family:'DejaVu Math TeX Gyre';-inkscape-font-specification:'DejaVu Math TeX Gyre, Normal';font-variant-ligatures:none;letter-spacing:0px;stroke-width:0.264583"
+       x="36.375362"
+       y="89.966377"
+       id="text94679-3"><tspan
+         sodipodi:role="line"
+         id="tspan94677-6"
+         style="stroke-width:0.264583"
+         x="36.375362"
+         y="89.966377">GND</tspan></text>
     <path
        style="fill:none;stroke:#c800c3;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 85.403842,93.989209 v 9.708261 h -9.264499"
